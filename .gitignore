@@ -1,0 +1,4 @@
+sensitive_file_tracker/__pycache__/
+sensitive_file_tracker/logs/
+sensitive_file_tracker/reports/
+*.pyc
