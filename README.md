@@ -51,4 +51,3 @@ D:\ImportantFiles
 [MEDIUM ALERT] credentials.json modified
 Current Risk Score: 3
 ```
-
